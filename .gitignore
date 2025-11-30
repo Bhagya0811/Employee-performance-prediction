@@ -1,0 +1,4 @@
+**/.env
+airflow/data
+FastAPI/ml_model.pkl
+FastAPI/__pycache__
